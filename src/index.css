@@ -1,0 +1,15 @@
+.bg-padding
+{
+  padding: 10%;
+}
+.box-height
+{
+  height: 120px;
+}
+/* Mobile only (up to 767px) */
+@media (max-width: 767px) {
+  .eventlist {
+    width: 250px;
+    margin: 0 auto; /* center it */
+  }
+}
